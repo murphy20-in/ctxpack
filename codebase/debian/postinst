@@ -1,0 +1,33 @@
+#!/bin/sh
+set -e
+
+case "$1" in
+    configure)
+        # Fix venv symlinks if dpkg stripped them
+        VENV_PY="/opt/ctxpack/venv/bin/python3"
+        if [ ! -f "$VENV_PY" ]; then
+            if [ -f "/opt/ctxpack/venv/bin/python3.12" ]; then
+                ln -sf python3.12 /opt/ctxpack/venv/bin/python3 2>/dev/null || true
+            fi
+        fi
+
+        # Fix any broken venv symlinks
+        if [ -d /opt/ctxpack/venv/lib ]; then
+            find /opt/ctxpack/venv -type l ! -exec test -e {} \; -delete 2>/dev/null || true
+        fi
+
+        echo ""
+        echo "  ┌──────────────────────────────────────────────┐"
+        echo "  │  ctxpack v0.1.0-4 installed successfully!    │"
+        echo "  │                                              │"
+        echo "  │  Commands:                                   │"
+        echo "  │    ctxpack init         Start in any repo    │"
+        echo "  │    ctxpack install-shell  Enable alias       │"
+        echo "  │    ctxpack --help       Full reference       │"
+        echo "  │    ctxpack prune        Clean old snapshots  │"
+        echo "  └──────────────────────────────────────────────┘"
+        echo ""
+        ;;
+esac
+
+exit 0

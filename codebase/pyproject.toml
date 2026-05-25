@@ -1,0 +1,80 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ctxpack"
+version = "0.1.0"
+description = "Universal session-context manager for LLM-assisted development"
+readme = "README.md"
+requires-python = ">=3.11"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [
+    {name = "Kaarthikeya", email = "kaarthikeya@example.com"},
+]
+keywords = ["llm", "context", "session", "developer-tools", "cli", "token-budget"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Environment :: Console",
+    "Intended Audience :: Developers",
+    "Operating System :: POSIX :: Linux",
+    "Operating System :: MacOS :: MacOS X",
+    "Operating System :: Microsoft :: Windows",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Software Development :: Quality Assurance",
+    "Topic :: Software Development :: Version Control :: Git",
+]
+
+dependencies = [
+    "click>=8.1",
+    "pyyaml>=6.0",
+    "pydantic>=2.0",
+    "rich>=13.0",
+    "tiktoken>=0.5",
+    "watchdog>=3.0",
+]
+
+[project.optional-dependencies]
+mcp = ["httpx>=0.25", "anyio>=3.7"]
+dev = [
+    "pytest>=7.4",
+    "pytest-cov>=4.1",
+    "pytest-mock>=3.12",
+    "ruff>=0.1",
+    "mypy>=1.7",
+]
+
+[project.scripts]
+ctxpack = "ctxpack.cli:main"
+ctxpack-cli = "ctxpack.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/kaarthikeya/ctxpack"
+Repository = "https://github.com/kaarthikeya/ctxpack.git"
+Issues = "https://github.com/kaarthikeya/ctxpack/issues"
+
+[tool.ruff]
+line-length = 100
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "N", "UP", "B", "SIM"]
+
+[tool.ruff.lint.isort]
+known-first-party = ["ctxpack"]
+
+[tool.mypy]
+strict = true
+python_version = "3.11"
+ignore_missing_imports = true
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.setuptools.packages.find]
+include = ["ctxpack*"]
+
+[tool.setuptools.package-data]
+ctxpack = ["hooks/*.sh"]

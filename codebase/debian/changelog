@@ -1,0 +1,71 @@
+ctxpack (0.1.0-4) unstable; urgency=medium
+
+  * Production stabilization release
+  * [B-1] Fixed session lifecycle: bare ctxpack persists session-start marker without daemon watcher; ctxpack watch runs foreground watcher
+  * [B-5] Fixed history table rendering (add_row was outside loop)
+  * [B-2/B-3] Unified dependency policy: all runtime deps are hard Depends, Python >=3.11
+  * [B-5] Removed pip installs from postinst
+  * [B-7] Fixed MCP save_session to load repo state before save; removed unused variables
+  * [H-10] Fixed history filename collision by including seconds in timestamp format
+  * [H-1] Fixed audit drift detection to pass loaded session for stale-file checks
+  * [H-3] Fixed pinned history restore: restore() searches both .yaml and .yaml.PINNED
+  * [H-5] Fixed .ctxignore to handle directory patterns recursively
+  * [H-7] Normalized all .deb file permissions
+  * [H-8] Fixed changelog trailer validity
+  * [M-1] Completed Python project metadata (authors, classifiers, URLs)
+  * [M-2] Removed mypy ignore-errors from watcher.py
+  * [M-3] Fixed verify_timeout_seconds config being ignored in verifier
+  * [M-4] Refined exception handling from broad except Exception
+  * [M-5] Updated all documentation to reflect actual behavior
+  * [M-6] build-deb.sh now uses wheel directly from setuptools entry points
+  * Lint: ruff clean, mypy strict passes
+  * Tests: all 62 existing tests pass
+
+ -- Kaarthikeya <kaarthikeya@example.com>  Fri, 22 May 2026 17:00:00 +0530
+
+ctxpack (0.1.0-3) unstable; urgency=medium
+
+  * System-integration audit fixes
+  * [CRITICAL] Removed pydantic/watchdog/rich from hard Depends
+  * [CRITICAL] Restored .dist-info (was breaking pip/importlib.metadata)
+  * [HIGH] Made rich optional in CLI and verifier (lazy import + fallback)
+  * [HIGH] Made watchdog optional in watcher (graceful no-op fallback)
+  * [HIGH] Made tiktoken optional in compiler (character-count fallback)
+  * [MEDIUM] Relaxed Python requirement from >=3.11 to >=3.10
+  * [MEDIUM] Added Suggests: git, python3-pydantic, python3-tiktoken
+  * [MEDIUM] Fixed shell file permissions (664 → 644)
+  * [LOW] Added postinst validation (verify import works)
+
+ -- Kaarthikeya <kaarthikeya@example.com>  Wed, 22 May 2026 10:00:00 +0530
+
+ctxpack (0.1.0-2) unstable; urgency=medium
+
+  * Patch release — audit-driven fixes
+  * [B-1] Fixed save command: uses load() instead of start() to avoid watcher re-init
+  * [B-2] Wired restore command: now loads session from history snapshots
+  * [B-3] Wired watch command: foreground SessionWatcher with Ctrl-C stop
+  * [B-5] Removed pip --break-system-packages from postinst; tiktoken-only fallback
+  * [H-1] Fixed session_number counter: reads YAML directly instead of date arithmetic
+  * [H-2] Fixed verifier ? help re-prompt: re-prompts instead of silent confirm
+  * [H-3] Fixed git diff --since: uses rev-list + diff instead of invalid --since flag
+  * [H-4] Fixed pinned history parsing: correct stem extraction for .PINNED files
+  * [H-5] Harden shell history: expanded exclusion list, secret pattern detection
+  * [H-6] Moved runtime deps from Recommends to Depends in DEBIAN/control
+  * [H-7] Fixed changelog maintainer field with valid name + email
+  * [M-1] Catch ContextTooLargeError in save flow with automatic retry
+  * [M-2] Fixed ShellInstaller path detection for .deb vs pip installs
+  * [M-4] Renamed audit-cmd to audit in CLI registration
+  * [M-5] Fixed datetime serialization: ISO format in save, timezone-aware reload
+  * [M-6] Added --emit (print/file/none) and --quiet flags to bare ctxpack invocation
+  * [M-8] Removed dist-info from .deb to avoid pip conflict
+  * [L-2] Made ctxpack-cli a symlink instead of a copy in .deb
+  * [L-3] Applied .ctxignore patterns in ContextExtractor
+  * [L-4] Added prune CLI command + auto-prune on save
+
+ -- Kaarthikeya <kaarthikeya@example.com>  Wed, 22 May 2026 10:00:00 +0530
+
+ctxpack (0.1.0-1) unstable; urgency=medium
+
+  * Initial release — session context manager for LLM-assisted development
+
+ -- Kaarthikeya <kaarthikeya@example.com>  Wed, 21 May 2026 15:56:00 +0530

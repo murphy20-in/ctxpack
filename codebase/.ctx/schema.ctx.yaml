@@ -1,0 +1,10 @@
+project:
+  name: ctxpack
+  domain: developer-tooling
+  lang: [python]
+  entry_point: ctxpack/cli.py
+constraints:
+  never: [hardcode paths, use os.path instead of pathlib]
+  always: [type hints on all functions, docstrings on all classes]
+active_context:
+  task: building ctxpack from scratch to .deb package

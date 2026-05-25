@@ -1,0 +1,10 @@
+#!/bin/sh
+set -e
+
+case "$1" in
+    remove|purge)
+        echo "Removing ctxpack v0.1.0-4..."
+        ;;
+esac
+
+exit 0

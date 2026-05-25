@@ -1,0 +1,5 @@
+ctxpack /usr/lib/python3/dist-packages/
+shells/ctxpack.bash /usr/share/ctxpack/shells/
+shells/ctxpack.zsh /usr/share/ctxpack/shells/
+shells/ctxpack.fish /usr/share/ctxpack/shells/
+shells/ctxpack.ps1 /usr/share/ctxpack/shells/

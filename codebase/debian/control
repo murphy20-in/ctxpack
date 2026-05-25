@@ -1,0 +1,23 @@
+Package: ctxpack
+Version: 0.1.0-4
+Section: utils
+Priority: optional
+Architecture: all
+Maintainer: Kaarthikeya <kaarthikeya@example.com>
+Depends: python3 (>= 3.11)
+Suggests: git
+Description: Universal session-context manager for LLM-assisted development
+ ctxpack captures, compresses, and restores project context across
+ LLM coding sessions. One command (ctxpack) handles everything.
+ .
+ Features:
+  - Token-budgeted context compilation (hard limit 900 tokens)
+  - Automatic session end detection (idle, commit, explicit)
+  - Rich TUI verify prompt with diff view
+  - Session history with prune and pin support
+  - Shell integration (bash, zsh, fish, powershell)
+  - Optional MCP server for tool protocol
+  - Git-aware context extraction with @ctx: annotations
+  - Pure-function compiler core (deterministic, zero I/O)
+ .
+ All Python dependencies are bundled in /opt/ctxpack/venv.

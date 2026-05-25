@@ -1,0 +1,104 @@
+# ctxpack — System Events
+# Version: 0.1.0
+# All events that drive the session lifecycle state machine.
+
+events:
+
+  SESSION_START:
+    trigger: "User runs /ctxpack in initialized repo"
+    source: "session.py::SessionManager.start()"
+    debounce: false
+    persistence: "Writes .ctx/.session_start with ISO timestamp"
+    recovery: "If .session_start exists on start, overwrite (restart session)"
+    downstream_consumers:
+      - watcher.py (begins monitoring for session end)
+      - extractor.py (uses .session_start timestamp as git diff reference)
+
+  SESSION_END:
+    trigger: "Watcher detects idle/SIGHUP/explicit save/commit hook"
+    source: "watcher.py::SessionWatcher callback"
+    debounce: true
+    debounce_window_seconds: 5
+    persistence: "Triggers extract → compile → verify → save flow"
+    recovery: "If save interrupted, .ctx/.pending_verify preserves state for next start"
+    downstream_consumers:
+      - extractor.py (begins context extraction)
+      - verifier.py (displays diff TUI)
+      - history.py (archives previous session to history/)
+
+  VERIFY_PENDING:
+    trigger: "Save flow started but verify step not yet confirmed by user"
+    source: "extractor.py → verifier.py handoff"
+    debounce: false
+    persistence: "Writes .ctx/.pending_verify with serialized SessionCtx"
+    recovery: "On next session start, check .pending_verify → run deferred verify"
+    downstream_consumers:
+      - session.py (checks for .pending_verify on start)
+      - verifier.py (shows pending verify prompt before context injection)
+
+  SAVE_REQUESTED:
+    trigger: "User explicitly types /ctxpack save"
+    source: "cli.py::save command"
+    debounce: false
+    persistence: "Writes .ctx/.saving as flag file"
+    recovery: "If .saving exists on next start, clean up and log warning"
+    downstream_consumers:
+      - watcher.py (detects .saving file creation → triggers SESSION_END callback)
+
+  RESTORE_REQUESTED:
+    trigger: "User types /ctxpack restore [date] or /ctxpack restore --pin [date]"
+    source: "cli.py::restore command"
+    debounce: false
+    persistence: "Reads from history/ archive, does NOT write any new state"
+    recovery: "If restore fails (no matching snapshot), print error and keep current state"
+    downstream_consumers:
+      - history.py::HistoryManager.restore()
+      - history.py::HistoryManager.list() (if no date specified)
+
+  IDLE_TIMEOUT:
+    trigger: "No file changes detected for watcher.idle_minutes (default 30)"
+    source: "watcher.py::IdleHandler"
+    debounce: false
+    persistence: "None — trigger only, no state written"
+    recovery: "If idle detected during active save flow, reset idle timer"
+    downstream_consumers:
+      - watcher.py (calls on_end callback with trigger='idle')
+
+  COMPILE_REQUESTED:
+    trigger: "Any code path needing a compiled context block"
+    source: "session.py (session start), cli.py (compile command), mcp_server.py (get_context tool)"
+    debounce: false
+    persistence: "None — in-memory compilation only"
+    recovery: "If compilation raises ContextTooLargeError, propagate with helpful message"
+    downstream_consumers:
+      - cli.py (compile command → emit to stdout)
+      - session.py (session start flow → inject)
+      - mcp_server.py (get_context tool → return JSON)
+
+  AUDIT_REQUESTED:
+    trigger: "User types /ctxpack audit"
+    source: "cli.py::audit command"
+    debounce: false
+    persistence: "None — audit is in-memory, displayed to user via rich table"
+    recovery: "If schema.ctx.yaml is unreadable, print degraded audit with error message"
+    downstream_consumers:
+      - audit.py::AuditEngine.audit()
+      - compiler.py (token analysis for each section)
+
+  COMMIT_DETECTED:
+    trigger: "Git post-commit hook creates .ctx/.commit_hook signal file"
+    source: "hooks/post-commit.sh"
+    debounce: false
+    persistence: "Writes .ctx/.commit_hook (empty flag file, 0 bytes)"
+    recovery: "If .commit_hook exists but is stale (>60 seconds old), treat as missed earlier trigger"
+    downstream_consumers:
+      - watcher.py (detects new file via watchdog → triggers SESSION_END callback)
+
+  NOTE_ADDED:
+    trigger: "User types /ctxpack note <text>"
+    source: "cli.py::note command"
+    debounce: false
+    persistence: "Appends timestamped entry to .ctx/.session_notes"
+    recovery: "If .session_notes is corrupted on read, truncate corrupt lines"
+    downstream_consumers:
+      - extractor.py (reads .session_notes during extraction)

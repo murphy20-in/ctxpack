@@ -1,0 +1,517 @@
+{
+  "/home/kaarthikeya/ctxpack/codebase/tests/test_watcher.py": {
+    "last_modified": 1779376840063409761,
+    "hash": "ed6f3e03557888b6",
+    "size": 1230
+  },
+  "/home/kaarthikeya/ctxpack/codebase/tests/test_compiler_edge_cases.py": {
+    "last_modified": 1779376840064409770,
+    "hash": "6c338de5f0a8ba0c",
+    "size": 3450
+  },
+  "/home/kaarthikeya/ctxpack/codebase/tests/test_history.py": {
+    "last_modified": 1779376840064409770,
+    "hash": "c385414a3ea56e8a",
+    "size": 2886
+  },
+  "/home/kaarthikeya/ctxpack/codebase/tests/test_models.py": {
+    "last_modified": 1779376840063409761,
+    "hash": "60ea1d1f4e6b97c1",
+    "size": 3495
+  },
+  "/home/kaarthikeya/ctxpack/codebase/tests/test_session.py": {
+    "last_modified": 1779376840064409770,
+    "hash": "f5c5cc3e2a7c196c",
+    "size": 1763
+  },
+  "/home/kaarthikeya/ctxpack/codebase/tests/test_verifier.py": {
+    "last_modified": 1779376840064409770,
+    "hash": "797353c0f961b21e",
+    "size": 1945
+  },
+  "/home/kaarthikeya/ctxpack/codebase/tests/test_mcp.py": {
+    "last_modified": 1779376840064409770,
+    "hash": "c6ed8199ae099b8d",
+    "size": 364
+  },
+  "/home/kaarthikeya/ctxpack/codebase/tests/test_compiler.py": {
+    "last_modified": 1779376840065409780,
+    "hash": "f72cf4e7926a7836",
+    "size": 4790
+  },
+  "/home/kaarthikeya/ctxpack/codebase/tests/test_extractor.py": {
+    "last_modified": 1779376840064409770,
+    "hash": "c434150086afd8a0",
+    "size": 1745
+  },
+  "/home/kaarthikeya/ctxpack/codebase/tests/test_integration.py": {
+    "last_modified": 1779376840064409770,
+    "hash": "b0f9603f70beeaa1",
+    "size": 3742
+  },
+  "/home/kaarthikeya/ctxpack/codebase/tests/test_audit.py": {
+    "last_modified": 1779376840064409770,
+    "hash": "954a6a2077231262",
+    "size": 3178
+  },
+  "/home/kaarthikeya/ctxpack/codebase/tests/conftest.py": {
+    "last_modified": 1779376840064409770,
+    "hash": "a52d5a70109f5615",
+    "size": 3041
+  },
+  "/home/kaarthikeya/ctxpack/codebase/tests/test_init.py": {
+    "last_modified": 1779376498428116208,
+    "hash": "6ee5d30ffee70652",
+    "size": 2206
+  },
+  "/home/kaarthikeya/ctxpack/codebase/ctxpack/history.py": {
+    "last_modified": 1779433556673998845,
+    "hash": "ef998e59bed8559b",
+    "size": 4021
+  },
+  "/home/kaarthikeya/ctxpack/codebase/ctxpack/session.py": {
+    "last_modified": 1779433643233107339,
+    "hash": "9be5c6b66fd097fc",
+    "size": 10372
+  },
+  "/home/kaarthikeya/ctxpack/codebase/ctxpack/__init__.py": {
+    "last_modified": 1779376248253517442,
+    "hash": "91447944015cec70",
+    "size": 22
+  },
+  "/home/kaarthikeya/ctxpack/codebase/ctxpack/installer.py": {
+    "last_modified": 1779433641126056013,
+    "hash": "4e3f56fb07649f9b",
+    "size": 3803
+  },
+  "/home/kaarthikeya/ctxpack/codebase/ctxpack/watcher.py": {
+    "last_modified": 1779434519920481059,
+    "hash": "e18acd53e335669e",
+    "size": 4478
+  },
+  "/home/kaarthikeya/ctxpack/codebase/ctxpack/compiler.py": {
+    "last_modified": 1779434450942796269,
+    "hash": "81e93c4a6d938084",
+    "size": 5966
+  },
+  "/home/kaarthikeya/ctxpack/codebase/ctxpack/verifier.py": {
+    "last_modified": 1779434501944041982,
+    "hash": "010cf8bf089d0267",
+    "size": 9081
+  },
+  "/home/kaarthikeya/ctxpack/codebase/ctxpack/mcp_server.py": {
+    "last_modified": 1779376840065409780,
+    "hash": "111179d4b5bd1010",
+    "size": 5609
+  },
+  "/home/kaarthikeya/ctxpack/codebase/ctxpack/init.py": {
+    "last_modified": 1779379994145025297,
+    "hash": "e9599fab73a0e477",
+    "size": 5633
+  },
+  "/home/kaarthikeya/ctxpack/codebase/ctxpack/extractor.py": {
+    "last_modified": 1779433639683020862,
+    "hash": "f203296bcf54ed8a",
+    "size": 8846
+  },
+  "/home/kaarthikeya/ctxpack/codebase/ctxpack/cli.py": {
+    "last_modified": 1779434487466688370,
+    "hash": "d5d1acf4c616c2e6",
+    "size": 12585
+  },
+  "/home/kaarthikeya/ctxpack/codebase/ctxpack/audit.py": {
+    "last_modified": 1779376840064409770,
+    "hash": "8b063b9692a64796",
+    "size": 2202
+  },
+  "/home/kaarthikeya/ctxpack/codebase/ctxpack/config.py": {
+    "last_modified": 1779376840063409761,
+    "hash": "67efbf6c769ff433",
+    "size": 568
+  },
+  "/home/kaarthikeya/ctxpack/codebase/ctxpack/contracts/models.py": {
+    "last_modified": 1779376840063409761,
+    "hash": "6b2d65d6a831c88a",
+    "size": 3407
+  },
+  "/home/kaarthikeya/ctxpack/codebase/ctxpack/contracts/results.py": {
+    "last_modified": 1779376840064409770,
+    "hash": "b33cbcc7dbf30492",
+    "size": 2278
+  },
+  "/home/kaarthikeya/ctxpack/codebase/ctxpack/contracts/__init__.py": {
+    "last_modified": 1779376935864333593,
+    "hash": "c9c2b080614dc492",
+    "size": 1566
+  },
+  "/home/kaarthikeya/ctxpack/codebase/ctxpack/contracts/constants.py": {
+    "last_modified": 1779376254606558042,
+    "hash": "5f536a1fa90a0e16",
+    "size": 794
+  },
+  "/home/kaarthikeya/ctxpack/codebase/ctxpack/contracts/type_aliases.py": {
+    "last_modified": 1779376252370543752,
+    "hash": "a5b3d9ee4d42f882",
+    "size": 550
+  },
+  "/home/kaarthikeya/ctxpack/codebase/ctxpack/contracts/errors.py": {
+    "last_modified": 1779376269548653531,
+    "hash": "8eddb6309987cd3c",
+    "size": 2122
+  },
+  "/home/kaarthikeya/ctxpack/codebase/debian/postinst": {
+    "last_modified": 1779434433630373406,
+    "hash": "3e45e849c23258a2",
+    "size": 1614
+  },
+  "/home/kaarthikeya/ctxpack/codebase/debian/prerm": {
+    "last_modified": 1779433600662070349,
+    "hash": "9c4a6109c5309f91",
+    "size": 117
+  },
+  "/home/kaarthikeya/ctxpack/codebase/debian/ctxpack/DEBIAN/postinst": {
+    "last_modified": 1779434529613955047,
+    "hash": "3e45e849c23258a2",
+    "size": 1614
+  },
+  "/home/kaarthikeya/ctxpack/codebase/debian/ctxpack/DEBIAN/prerm": {
+    "last_modified": 1779434529614645207,
+    "hash": "9c4a6109c5309f91",
+    "size": 117
+  },
+  "/home/kaarthikeya/ctxpack/codebase/debian/ctxpack/usr/share/ctxpack/shells/ctxpack.ps1": {
+    "last_modified": 1779434529605655475,
+    "hash": "b7252a68224fed47",
+    "size": 99
+  },
+  "/home/kaarthikeya/ctxpack/codebase/debian/ctxpack/usr/lib/python3/dist-packages/ctxpack/history.py": {
+    "last_modified": 1779413756000000000,
+    "hash": "ef998e59bed8559b",
+    "size": 4021
+  },
+  "/home/kaarthikeya/ctxpack/codebase/debian/ctxpack/usr/lib/python3/dist-packages/ctxpack/session.py": {
+    "last_modified": 1779413842000000000,
+    "hash": "9be5c6b66fd097fc",
+    "size": 10372
+  },
+  "/home/kaarthikeya/ctxpack/codebase/debian/ctxpack/usr/lib/python3/dist-packages/ctxpack/__init__.py": {
+    "last_modified": 1779356448000000000,
+    "hash": "91447944015cec70",
+    "size": 22
+  },
+  "/home/kaarthikeya/ctxpack/codebase/debian/ctxpack/usr/lib/python3/dist-packages/ctxpack/installer.py": {
+    "last_modified": 1779413840000000000,
+    "hash": "4e3f56fb07649f9b",
+    "size": 3803
+  },
+  "/home/kaarthikeya/ctxpack/codebase/debian/ctxpack/usr/lib/python3/dist-packages/ctxpack/watcher.py": {
+    "last_modified": 1779414718000000000,
+    "hash": "e18acd53e335669e",
+    "size": 4478
+  },
+  "/home/kaarthikeya/ctxpack/codebase/debian/ctxpack/usr/lib/python3/dist-packages/ctxpack/compiler.py": {
+    "last_modified": 1779414650000000000,
+    "hash": "81e93c4a6d938084",
+    "size": 5966
+  },
+  "/home/kaarthikeya/ctxpack/codebase/debian/ctxpack/usr/lib/python3/dist-packages/ctxpack/verifier.py": {
+    "last_modified": 1779414700000000000,
+    "hash": "010cf8bf089d0267",
+    "size": 9081
+  },
+  "/home/kaarthikeya/ctxpack/codebase/debian/ctxpack/usr/lib/python3/dist-packages/ctxpack/mcp_server.py": {
+    "last_modified": 1779357040000000000,
+    "hash": "111179d4b5bd1010",
+    "size": 5609
+  },
+  "/home/kaarthikeya/ctxpack/codebase/debian/ctxpack/usr/lib/python3/dist-packages/ctxpack/init.py": {
+    "last_modified": 1779360194000000000,
+    "hash": "e9599fab73a0e477",
+    "size": 5633
+  },
+  "/home/kaarthikeya/ctxpack/codebase/debian/ctxpack/usr/lib/python3/dist-packages/ctxpack/extractor.py": {
+    "last_modified": 1779413838000000000,
+    "hash": "f203296bcf54ed8a",
+    "size": 8846
+  },
+  "/home/kaarthikeya/ctxpack/codebase/debian/ctxpack/usr/lib/python3/dist-packages/ctxpack/cli.py": {
+    "last_modified": 1779414686000000000,
+    "hash": "d5d1acf4c616c2e6",
+    "size": 12585
+  },
+  "/home/kaarthikeya/ctxpack/codebase/debian/ctxpack/usr/lib/python3/dist-packages/ctxpack/audit.py": {
+    "last_modified": 1779357040000000000,
+    "hash": "8b063b9692a64796",
+    "size": 2202
+  },
+  "/home/kaarthikeya/ctxpack/codebase/debian/ctxpack/usr/lib/python3/dist-packages/ctxpack/config.py": {
+    "last_modified": 1779357040000000000,
+    "hash": "67efbf6c769ff433",
+    "size": 568
+  },
+  "/home/kaarthikeya/ctxpack/codebase/debian/ctxpack/usr/lib/python3/dist-packages/ctxpack/contracts/models.py": {
+    "last_modified": 1779357040000000000,
+    "hash": "6b2d65d6a831c88a",
+    "size": 3407
+  },
+  "/home/kaarthikeya/ctxpack/codebase/debian/ctxpack/usr/lib/python3/dist-packages/ctxpack/contracts/results.py": {
+    "last_modified": 1779357040000000000,
+    "hash": "b33cbcc7dbf30492",
+    "size": 2278
+  },
+  "/home/kaarthikeya/ctxpack/codebase/debian/ctxpack/usr/lib/python3/dist-packages/ctxpack/contracts/__init__.py": {
+    "last_modified": 1779357134000000000,
+    "hash": "c9c2b080614dc492",
+    "size": 1566
+  },
+  "/home/kaarthikeya/ctxpack/codebase/debian/ctxpack/usr/lib/python3/dist-packages/ctxpack/contracts/constants.py": {
+    "last_modified": 1779356454000000000,
+    "hash": "5f536a1fa90a0e16",
+    "size": 794
+  },
+  "/home/kaarthikeya/ctxpack/codebase/debian/ctxpack/usr/lib/python3/dist-packages/ctxpack/contracts/type_aliases.py": {
+    "last_modified": 1779356452000000000,
+    "hash": "a5b3d9ee4d42f882",
+    "size": 550
+  },
+  "/home/kaarthikeya/ctxpack/codebase/debian/ctxpack/usr/lib/python3/dist-packages/ctxpack/contracts/errors.py": {
+    "last_modified": 1779356468000000000,
+    "hash": "8eddb6309987cd3c",
+    "size": 2122
+  },
+  "/home/kaarthikeya/ctxpack/codebase/debian/ctxpack/usr/bin/ctxpack": {
+    "last_modified": 1779434529601018886,
+    "hash": "e6d157a4fa74900b",
+    "size": 80
+  },
+  "/home/kaarthikeya/ctxpack/codebase/debian/ctxpack/usr/bin/ctxpack-cli": {
+    "last_modified": 1779434529601018886,
+    "hash": "e6d157a4fa74900b",
+    "size": 80
+  },
+  "/home/kaarthikeya/ctxpack/codebase/shells/ctxpack.ps1": {
+    "last_modified": 1779376273585679330,
+    "hash": "b7252a68224fed47",
+    "size": 99
+  },
+  "/home/kaarthikeya/ctxpack/codebase_crescendo_prompt.md": {
+    "last_modified": 1779365532696114787,
+    "hash": "a45817282b9e0d86",
+    "size": 36308
+  },
+  "/home/kaarthikeya/ctxpack/doc/build plan/BUILD_ORCHESTRATION.md": {
+    "last_modified": 1779364228995317309,
+    "hash": "fcf15303318278fc",
+    "size": 11333
+  },
+  "/home/kaarthikeya/ctxpack/doc/build plan/PHASE PROMPT/PHASE 4 MINIMAL IMPLEMENTATION ENGINE.md": {
+    "last_modified": 1779364016289434622,
+    "hash": "0f4a897b743b93cd",
+    "size": 12069
+  },
+  "/home/kaarthikeya/ctxpack/doc/build plan/PHASE PROMPT/PHASE 5 STATIC VALIDATION ENGINE.md": {
+    "last_modified": 1779364033702752483,
+    "hash": "0ea7ade799adcf6e",
+    "size": 7883
+  },
+  "/home/kaarthikeya/ctxpack/doc/build plan/PHASE PROMPT/PHASE 12 FINAL PR ENGINE.md": {
+    "last_modified": 1779364204949878388,
+    "hash": "4e37699b9bc9c789",
+    "size": 12594
+  },
+  "/home/kaarthikeya/ctxpack/doc/build plan/PHASE PROMPT/PHASE 0 SPEC LOCK ENGINE.md": {
+    "last_modified": 1779363910668506645,
+    "hash": "32bdab6c0f44b08c",
+    "size": 16191
+  },
+  "/home/kaarthikeya/ctxpack/doc/build plan/PHASE PROMPT/PHASE 9 INTEGRATION ENGINE.md": {
+    "last_modified": 1779364125238423346,
+    "hash": "f00a541bccd569cc",
+    "size": 18570
+  },
+  "/home/kaarthikeya/ctxpack/doc/build plan/PHASE PROMPT/PHASE 3 INVARIANT TEST SYNTHESIS ENGINE.md": {
+    "last_modified": 1779363993936026597,
+    "hash": "1062caf079a43e4b",
+    "size": 15047
+  },
+  "/home/kaarthikeya/ctxpack/doc/build plan/PHASE PROMPT/PHASE 6 REPAIR ENGINE.md": {
+    "last_modified": 1779364048885029624,
+    "hash": "658f8b8d71a04d9b",
+    "size": 6314
+  },
+  "/home/kaarthikeya/ctxpack/doc/build plan/PHASE PROMPT/PHASE 8 VERTICAL SLICE EXPANSION ENGINE.md": {
+    "last_modified": 1779364097978925768,
+    "hash": "f4e062a44b8088f0",
+    "size": 12052
+  },
+  "/home/kaarthikeya/ctxpack/doc/build plan/PHASE PROMPT/PHASE 11 HARDENING ENGINE.md": {
+    "last_modified": 1779364177537378001,
+    "hash": "deefa4172bc05679",
+    "size": 11993
+  },
+  "/home/kaarthikeya/ctxpack/doc/build plan/PHASE PROMPT/PHASE 1 REPOSITORY GRAPH ENGINE.md": {
+    "last_modified": 1779363937645999094,
+    "hash": "2f0e11a7e2b3d92f",
+    "size": 15546
+  },
+  "/home/kaarthikeya/ctxpack/doc/build plan/PHASE PROMPT/PHASE 10 OSS PACKAGING ENGINE.md": {
+    "last_modified": 1779364150071876656,
+    "hash": "8517337366b93773",
+    "size": 10628
+  },
+  "/home/kaarthikeya/ctxpack/doc/build plan/PHASE PROMPT/PHASE 2  CONTRACT ENGINE.md": {
+    "last_modified": 1779363962226447770,
+    "hash": "81eca4f9db00089b",
+    "size": 12230
+  },
+  "/home/kaarthikeya/ctxpack/doc/build plan/PHASE PROMPT/PHASE 7 STATE COMPRESSION ENGINE.md": {
+    "last_modified": 1779364074794502559,
+    "hash": "12504d864f05848a",
+    "size": 9675
+  },
+  "/home/kaarthikeya/ctxpack/doc/build plan/GLOBAL PIPELINE STRUCTURE/crescendo chain.md": {
+    "last_modified": 1779363160448791031,
+    "hash": "0127c9eb852fb1a5",
+    "size": 9075
+  },
+  "/home/kaarthikeya/ctxpack/doc/build plan/MASTER SYSTEM PROMPT/MASTER SYSTEM PROMPT.md": {
+    "last_modified": 1779363874271842270,
+    "hash": "b0dee791041d0202",
+    "size": 12020
+  },
+  "/home/kaarthikeya/ctxpack/doc/spec/FAILURE_MATRIX.md": {
+    "last_modified": 1779364278598222754,
+    "hash": "c3b90e86fd850537",
+    "size": 7899
+  },
+  "/home/kaarthikeya/ctxpack/doc/spec/STATE.md": {
+    "last_modified": 1779364259815879907,
+    "hash": "3001ff079f387656",
+    "size": 4301
+  },
+  "/home/kaarthikeya/ctxpack/doc/spec/INVARIANTS.md": {
+    "last_modified": 1779364240260522944,
+    "hash": "34e2bfca02ae3411",
+    "size": 2863
+  },
+  "/home/kaarthikeya/ctxpack/doc/spec/EVENTS.yaml": {
+    "last_modified": 1779364250427708535,
+    "hash": "c332a7e6130fcf33",
+    "size": 4494
+  },
+  "/home/kaarthikeya/ctxpack/doc/spec/SPEC.md": {
+    "last_modified": 1779364234873457563,
+    "hash": "48963a669962a796",
+    "size": 4255
+  },
+  "/home/kaarthikeya/ctxpack/doc/md/ctxpack_crescendo_prompt.md": {
+    "last_modified": 1779275753047209078,
+    "hash": "53e56dcfc210fb94",
+    "size": 41474
+  },
+  "/home/kaarthikeya/ctxpack/doc/foundation/design_principles.md": {
+    "last_modified": 1779363644779653179,
+    "hash": "adf3fca61f0b0f5b",
+    "size": 5624
+  },
+  "/home/kaarthikeya/ctxpack/doc/foundation/vision.md": {
+    "last_modified": 1779363616896144203,
+    "hash": "dc6d6b8b12d694e5",
+    "size": 3662
+  },
+  "/home/kaarthikeya/ctxpack/doc/foundation/constraints.md": {
+    "last_modified": 1779363630925400284,
+    "hash": "35004522e342aff5",
+    "size": 5597
+  },
+  "/home/kaarthikeya/ctxpack/doc/doc/ctxpack_deb_system_audit_and_fix_report.md": {
+    "last_modified": 1779434292576928162,
+    "hash": "b4e68186f1641208",
+    "size": 10524
+  },
+  "/home/kaarthikeya/ctxpack/doc/doc/ctxpack_audit.md": {
+    "last_modified": 1779431389178963864,
+    "hash": "f46af73c8255bff9",
+    "size": 22614
+  },
+  "/home/kaarthikeya/ctxpack/doc/doc/codebasePRaudit.md": {
+    "last_modified": 1779435533487466930,
+    "hash": "e01917f4a99f26ae",
+    "size": 26230
+  },
+  "/home/kaarthikeya/ctxpack/doc/doc/goal.md": {
+    "last_modified": 1779436486063833999,
+    "hash": "d6d3e6131d55f76d",
+    "size": 12125
+  },
+  "/home/kaarthikeya/ctxpack/doc/doc/steps.md": {
+    "last_modified": 1779434574506814337,
+    "hash": "94136ad16d89b685",
+    "size": 15928
+  },
+  "/home/kaarthikeya/ctxpack/doc/architecture/tate_machine.md": {
+    "last_modified": 1779363606910961938,
+    "hash": "6c1cb6168a728101",
+    "size": 8349
+  },
+  "/home/kaarthikeya/ctxpack/doc/architecture/memory_model.md": {
+    "last_modified": 1779363404638260183,
+    "hash": "5cef96f4979d1bec",
+    "size": 11737
+  },
+  "/home/kaarthikeya/ctxpack/doc/architecture/retrieval_pipeline.md": {
+    "last_modified": 1779363589619645713,
+    "hash": "f6971cdab36b01c5",
+    "size": 8107
+  },
+  "/home/kaarthikeya/ctxpack/doc/architecture/system_overview.md": {
+    "last_modified": 1779363339713071931,
+    "hash": "5b191e6da0efa3e0",
+    "size": 17697
+  },
+  "/home/kaarthikeya/ctxpack/doc/architecture/prompt_assembly.md": {
+    "last_modified": 1779363574443367956,
+    "hash": "382dfef2d601ce2f",
+    "size": 6535
+  },
+  "/home/kaarthikeya/ctxpack/doc/ai/decisions.md": {
+    "last_modified": 1779363538886717197,
+    "hash": "492965a9b4b82571",
+    "size": 4243
+  },
+  "/home/kaarthikeya/ctxpack/doc/ai/session_state.yaml": {
+    "last_modified": 1779363553765989520,
+    "hash": "c9956936c980b770",
+    "size": 3000
+  },
+  "/home/kaarthikeya/ctxpack/doc/ai/current_task.md": {
+    "last_modified": 1779363528976535820,
+    "hash": "c8aff6c3c3f5f265",
+    "size": 1679
+  },
+  "/home/kaarthikeya/ctxpack/codebase/README.md": {
+    "last_modified": 1779433694040344957,
+    "hash": "6e6ba9ceb849bfa6",
+    "size": 3138
+  },
+  "/home/kaarthikeya/ctxpack/codebase/FINAL_AUDIT.md": {
+    "last_modified": 1779376969226655315,
+    "hash": "a74259c74a414c51",
+    "size": 805
+  },
+  "/home/kaarthikeya/ctxpack/codebase/CONTRIBUTING.md": {
+    "last_modified": 1779376863943640044,
+    "hash": "a2e0816ff1d22b98",
+    "size": 377
+  },
+  "/home/kaarthikeya/ctxpack/codebase/debian/ctxpack/usr/lib/python3/dist-packages/ctxpack-0.1.0.dist-info/entry_points.txt": {
+    "last_modified": 1779414728000000000,
+    "hash": "c438fdd3e386932e",
+    "size": 76
+  },
+  "/home/kaarthikeya/ctxpack/codebase/debian/ctxpack/usr/lib/python3/dist-packages/ctxpack-0.1.0.dist-info/top_level.txt": {
+    "last_modified": 1779414728000000000,
+    "hash": "8871c6251ccfdde5",
+    "size": 8
+  }
+}

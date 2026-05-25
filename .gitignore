@@ -1,0 +1,49 @@
+# Build and python artifacts
+__pycache__/
+*.pyc
+*.pyo
+build/
+dist/
+*.egg-info/
+*.whl
+*.egg
+.venv/
+venv/
+env/
+
+# IDE / System
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# Agent caches and logs
+.agents/
+.codex/
+.commandcode/
+.mypy_cache/
+.ruff_cache/
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+
+# Graphify artifacts & cache
+graphify-out/cache/
+graphify-out/.graphify_*
+
+# Built package artifacts
+*.deb
+debian/ctxpack/
+debian/*.debhelper
+debian/*.substvars
+debian/.debhelper/
+debian/debhelper-build-stamp
+debian/files
+
+# ctxpack session artifacts
+.ctx/.injected_context
+.ctx/handoff.md
+.ctx/.last_handoff.yaml

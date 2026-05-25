@@ -1,0 +1,146 @@
+{
+  "project": "ctxpack",
+  "version": "0.1.0",
+  "generated_at": "2026-05-21T00:00:00Z",
+  "structure": {
+    "doc": {
+      "purpose": "Project documentation and build plan specifications",
+      "subdirectories": {
+        "ai": {
+          "purpose": "AI-assisted development tracking and decision records",
+          "files": {
+            "current_task.md": "Tracks the active AI development task and focus",
+            "decisions.md": "Architecture Decision Record (ADR) log",
+            "repo_map.json": "Machine-readable repository structure map",
+            "session_state.yaml": "Current AI session state for continuity"
+          }
+        },
+        "architecture": {
+          "purpose": "System architecture documentation",
+          "files": {
+            "memory_model.md": "Three-tier memory architecture (long-term, short-term, archive)",
+            "prompt_assembly.md": "How context blocks are assembled and compiled",
+            "retrieval_pipeline.md": "Context retrieval and injection pipeline",
+            "system_overview.md": "High-level system architecture and subsystem descriptions",
+            "tate_machine.md": "Session and build phase state machine definitions"
+          }
+        },
+        "build_plan": {
+          "purpose": "Deterministic 13-phase crescendo build pipeline",
+          "subdirectories": {
+            "GLOBAL_PIPELINE_STRUCTURE": {
+              "files": {
+                "crescendo_chain.md": "Full 13-phase pipeline specification with digest handoff mechanics"
+              }
+            },
+            "MASTER_SYSTEM_PROMPT": {
+              "files": {
+                "MASTER_SYSTEM_PROMPT.md": "System prompt template used at the start of every phase"
+              }
+            },
+            "PHASE_PROMPT": {
+              "purpose": "Individual phase prompt templates (Phase 0 through Phase 12)",
+              "files": {
+                "PHASE_0_SPEC_LOCK_ENGINE.md": "Immutable specification creation",
+                "PHASE_1_REPOSITORY_GRAPH_ENGINE.md": "Deterministic repo graph and ownership model",
+                "PHASE_2_CONTRACT_ENGINE.md": "Pydantic v2 contract definitions",
+                "PHASE_3_INVARIANT_TEST_SYNTHESIS_ENGINE.md": "Test matrix before implementation",
+                "PHASE_4_MINIMAL_IMPLEMENTATION_ENGINE.md": "Core implementation (schema, config, compiler)",
+                "PHASE_5_STATIC_VALIDATION_ENGINE.md": "Repository validation (mypy, ruff, pytest)",
+                "PHASE_6_REPAIR_ENGINE.md": "Minimal deterministic patches fixing validated violations",
+                "PHASE_7_STATE_COMPRESSION_ENGINE.md": "State compression into continuation context",
+                "PHASE_8_VERTICAL_SLICE_EXPANSION_ENGINE.md": "One complete subsystem at a time",
+                "PHASE_9_INTEGRATION_ENGINE.md": "Vertical slice integration into runtime lifecycle",
+                "PHASE_10_OSS_PACKAGING_ENGINE.md": "Open-source release packaging",
+                "PHASE_11_HARDENING_ENGINE.md": "Production hardening audit",
+                "PHASE_12_FINAL_PR_ENGINE.md": "Final audit and PR preparation"
+              }
+            }
+          }
+        },
+        "foundation": {
+          "purpose": "Foundational project principles and constraints",
+          "files": {
+            "constraints.md": "Project constraints and boundary conditions",
+            "design_principles.md": "Core design principles guiding all decisions",
+            "vision.md": "Project vision, mission, and long-term goals"
+          }
+        },
+        "md": {
+          "purpose": "Markdown reference documents",
+          "files": {
+            "ctxpack_crescendo_prompt.md": "The 8-stage implementation-oriented build prompt chain"
+          }
+        }
+      }
+    },
+    "ctxpack": {
+      "purpose": "Python package source (planned)",
+      "expected_files": [
+        "__init__.py",
+        "cli.py",
+        "init.py",
+        "session.py",
+        "extractor.py",
+        "compiler.py",
+        "verifier.py",
+        "watcher.py",
+        "mcp_server.py",
+        "audit.py",
+        "config.py",
+        "history.py",
+        "installer.py",
+        "models/__init__.py",
+        "models/schema.py",
+        "models/session.py"
+      ]
+    },
+    "tests": {
+      "purpose": "Test suite (planned)",
+      "expected_files": [
+        "test_models.py",
+        "test_init.py",
+        "test_compiler.py",
+        "test_audit.py",
+        "test_extractor.py",
+        "test_watcher.py",
+        "test_verifier.py",
+        "test_history.py",
+        "test_session.py",
+        "test_mcp.py",
+        "test_integration.py",
+        "test_compiler_edge_cases.py",
+        "fixtures/schema_valid.yaml",
+        "fixtures/schema_invalid.yaml"
+      ]
+    },
+    "shells": {
+      "purpose": "Shell dispatch scripts",
+      "expected_files": [
+        "ctxpack.bash",
+        "ctxpack.zsh",
+        "ctxpack.fish",
+        "ctxpack.ps1"
+      ]
+    },
+    "dot_ctx": {
+      "purpose": "ctxpack's own dogfooding .ctx/ directory",
+      "expected_files": [
+        "schema.ctx.yaml",
+        "session.yaml"
+      ]
+    }
+  },
+  "dependency_graph": {
+    "cli_py": ["init_py", "session_py", "audit_py", "config_py", "mcp_server_py"],
+    "init_py": ["models/schema_py"],
+    "session_py": ["compiler_py", "extractor_py", "verifier_py", "watcher_py", "history_py"],
+    "compiler_py": ["models/schema_py", "models/session_py", "config_py"],
+    "extractor_py": ["models/schema_py", "models/session_py"],
+    "verifier_py": ["models/session_py", "config_py"],
+    "watcher_py": [],
+    "history_py": ["models/session_py"],
+    "audit_py": ["compiler_py", "config_py"],
+    "mcp_server_py": ["compiler_py", "config_py"]
+  }
+}
